@@ -1,0 +1,170 @@
+body{
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: center;
+}
+
+#logo{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#logo img{
+    width: 60%;
+    height: auto;
+    object-fit: contain;
+}
+
+.list_box{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.list_box ul{
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+}
+
+.list_box ul li a{
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    font-size: 28px;
+    color: rgb(97, 179, 16);
+}
+
+.list_box ul li a:hover{
+    box-shadow: 0 0 8px 5px rgb(173, 160, 160);
+    border-radius: 8px;
+    font-size: 32px;
+    transition: all 0.3 ease;
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20%;
+    box-sizing: border-box;
+    align-items: stretch;
+}
+
+.menu{
+    width: 40%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+#phone{
+    width: 60%;
+    display: flex;
+}
+
+#phone img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.choice{
+    display: flex;
+    gap: 2px;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 135px;
+    box-sizing: border-box;
+    border: 1.5px solid rgb(40, 34, 34);
+    padding: 4px;
+}
+
+.choice img{
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.choice p{
+    font-size: 20px;
+    color: rgb(9, 144, 228);
+}
+
+.product{
+    width: 100%;
+    padding: 0 20%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.box_product{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.box_product p{
+    margin: 0;
+}
+
+.list_product{
+    width: 240px;
+    height: 200px;
+    border: 1px solid rgb(109, 108, 108);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.list_product img{
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.list_product p{
+    font-size: 18px;
+}
+
+.price_box{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    justify-content: center;
+    align-items: center;
+}
+
+.information{
+    width: 100%;
+    padding: 0 20%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-around;
+}
+
+.end{
+    width: 300px;
+    height: 200px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.end p{
+    margin: 0;
+    font-size: larger;
+}
